@@ -9,7 +9,7 @@ on:
       - "settings.gradle.kts"
       - "gradle.properties"
       - "gradlew"
-      - "gradlew.bat
+      - "gradlew.bat"
       - ".github/workflows/android-ci.yml"
   push:
     branches: [main]
