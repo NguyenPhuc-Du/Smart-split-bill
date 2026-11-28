@@ -50,4 +50,11 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Make gradlew 
+      - name: Make gradlew executable
+        run: chmod +x ./gradlew
+
+      - name: Assemble debug
+        run: ./gradlew assembleDebug --stacktrace --no-daemon
+        
+      - name: Unit tests
+        run: ./gradlew test --stacktrace --no-daemon
